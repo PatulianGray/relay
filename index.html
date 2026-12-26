@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Relay — бесплатный мессенджер для Windows. Сообщения, звонки, файлы и показ экрана.">
+  <meta name="theme-color" content="#0a246a">
+  <title>Relay — скачать для Windows</title>
+  <link rel="icon" href="relay.ico" sizes="any">
+  <link rel="stylesheet" href="style.css">
+  <script src="release.js" defer></script>
+</head>
+<body>
+  <div class="window">
+    <header>
+      <div class="caption title-bar"><img src="relay.ico" width="18" height="18" alt="">Relay</div>
+      <nav class="menu" aria-label="Разделы сайта">
+        <a href="#download"><u>С</u>качать</a>
+        <a href="#start"><u>К</u>ак начать</a>
+        <a href="#network"><u>С</u>еть и данные</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="body-pane inset">
+        <div class="intro">
+          <img class="app-icon" src="relay.ico" width="48" height="48" alt="">
+          <div>
+            <h1>Relay</h1>
+            <p>Бесплатный мессенджер для Windows.</p>
+          </div>
+        </div>
+        <p>Пишите сообщения, звоните, отправляйте файлы и показывайте экран. Можно создать группу или договориться о деле со сроком и напоминанием.</p>
+
+        <section class="package" id="download" aria-labelledby="download-title">
+          <h2 class="caption" id="download-title">Скачать для Windows</h2>
+          <div class="package-body">
+            <span class="icon-download" aria-hidden="true"></span>
+            <div class="package-info">
+              <strong>Windows x64</strong>
+              <p id="release-status">Публичная сборка пока недоступна.</p>
+              <p id="release-format" hidden></p>
+            </div>
+            <a class="button" id="release-download" hidden>Скачать</a>
+          </div>
+          <a class="source-link" id="release-source" hidden>Исходники этой версии</a>
+        </section>
+
+        <section class="start" id="start" aria-labelledby="start-title">
+          <h2 id="start-title">Как начать</h2>
+          <ol>
+            <li>Скачайте и откройте Relay.</li>
+            <li>Выберите ник. Телефон и почта не нужны.</li>
+            <li>Отправьте другу код приглашения или найдите его по нику.</li>
+          </ol>
+        </section>
+      </div>
+
+      <section class="network inset" id="network" aria-labelledby="network-title">
+        <h2 id="network-title">Сеть и данные</h2>
+        <dl>
+          <div><dt>Соединение</dt><dd>P2P — напрямую, если сеть позволяет</dd></div>
+          <div><dt>Переписка</dt><dd>Личные сообщения шифруются при передаче</dd></div>
+          <div><dt>История</dt><dd>Хранится на вашем компьютере</dd></div>
+        </dl>
+        <details>
+          <summary>Если не получается позвонить</summary>
+          <p>Звонок может не пройти, если между компьютерами нет подходящего маршрута. Текст всё ещё может дойти через OpenDHT. При прямом звонке собеседник видит ваш IP-адрес.</p>
+        </details>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
