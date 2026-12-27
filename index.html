@@ -42,8 +42,14 @@
               <p id="release-format" hidden></p>
             </div>
             <a class="button" id="release-download" hidden>Скачать</a>
+            <form id="release-form" hidden>
+              <label for="release-password">Пароль:</label>
+              <input id="release-password" type="password" autocomplete="off" spellcheck="false" required>
+              <button class="button" id="release-open">Скачать</button>
+              <p id="release-note" role="status">Пароль даёт тот, кто позвал вас в Relay.</p>
+            </form>
           </div>
-          <a class="source-link" id="release-source" hidden>Исходники этой версии</a>
+          <a class="source-link" id="release-libraries" hidden>Открытые библиотеки внутри Relay</a>
         </section>
 
         <section class="start" id="start" aria-labelledby="start-title">

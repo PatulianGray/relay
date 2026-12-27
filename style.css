@@ -65,6 +65,11 @@ h2 { font-size: 15px; }
   font-weight: bold;
 }
 .button:active { border-color: var(--sunk); box-shadow: inset 1px 1px #404040; }
+#release-form { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+#release-password { flex: 1 1 130px; max-width: 230px; min-width: 0; padding: 4px 5px; border: 2px solid; border-color: var(--sunk); background: #fff; color: #111; font: inherit; }
+#release-form .button { font: inherit; font-weight: bold; }
+#release-form .button:disabled { color: #808080; text-shadow: 1px 1px #fff; }
+#release-note { flex: 1 1 100%; font-size: 12px; }
 .source-link { display: block; width: fit-content; margin: 0 10px 9px; font-size: 12px; }
 .icon-download { display: inline-block; width: 23px; height: 24px; position: relative; flex: none; }
 .icon-download::before, .icon-download::after { content: ''; position: absolute; }
