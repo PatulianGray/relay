@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Relay — бесплатный мессенджер для Windows. Сообщения, звонки, файлы и показ экрана.">
+  <meta name="description" content="Relay — бесплатный мессенджер для Windows и Android. Сообщения, звонки, файлы и показ экрана.">
   <meta name="theme-color" content="#0a246a">
-  <title>Relay — скачать для Windows</title>
+  <title>Relay — скачать для Windows и Android</title>
   <link rel="icon" href="relay.ico" sizes="any">
   <link rel="stylesheet" href="style.css">
   <script src="release.js" defer></script>
@@ -27,28 +27,39 @@
           <img class="app-icon" src="relay.ico" width="48" height="48" alt="">
           <div>
             <h1>Relay</h1>
-            <p>Бесплатный мессенджер для Windows.</p>
+            <p>Бесплатный мессенджер для Windows и Android.</p>
           </div>
         </div>
         <p>Пишите сообщения, звоните, отправляйте файлы и показывайте экран. Можно создать группу или договориться о деле со сроком и напоминанием.</p>
 
         <section class="package" id="download" aria-labelledby="download-title">
-          <h2 class="caption" id="download-title">Скачать для Windows</h2>
-          <div class="package-body">
-            <span class="icon-download" aria-hidden="true"></span>
-            <div class="package-info">
-              <strong>Windows x64</strong>
-              <p id="release-status">Публичная сборка пока недоступна.</p>
-              <p id="release-format" hidden></p>
-            </div>
-            <a class="button" id="release-download" hidden>Скачать</a>
-            <form id="release-form" hidden>
+          <h2 class="caption" id="download-title">Скачать</h2>
+          <form class="package-body" id="release-form">
+            <div class="password" id="release-secret" hidden>
               <label for="release-password">Пароль:</label>
               <input id="release-password" type="password" autocomplete="off" spellcheck="false" required>
-              <button class="button" id="release-open">Скачать</button>
-              <p id="release-note" role="status">Пароль даёт тот, кто позвал вас в Relay.</p>
-            </form>
-          </div>
+              <p id="release-note" role="status">Пароль даёт тот, кто позвал вас в Relay. Он один для обеих программ.</p>
+            </div>
+            <div class="package-row" id="windows">
+              <span class="icon-download" aria-hidden="true"></span>
+              <div class="package-info">
+                <strong>Windows x64</strong>
+                <p id="windows-status">Публичная сборка пока недоступна.</p>
+                <p id="windows-format" hidden></p>
+              </div>
+              <button class="button" id="windows-open" value="windows" hidden>Скачать</button>
+              <a class="button" id="release-download" hidden>Скачать</a>
+            </div>
+            <div class="package-row" id="android" hidden>
+              <span class="icon-download" aria-hidden="true"></span>
+              <div class="package-info">
+                <strong>Android 10 и новее</strong>
+                <p id="android-status"></p>
+                <p id="android-format" hidden></p>
+              </div>
+              <button class="button" id="android-open" value="android">Скачать</button>
+            </div>
+          </form>
           <a class="source-link" id="release-libraries" hidden>Открытые библиотеки внутри Relay</a>
         </section>
 
@@ -59,6 +70,15 @@
             <li>Выберите ник. Телефон и почта не нужны.</li>
             <li>Отправьте другу код приглашения или найдите его по нику.</li>
           </ol>
+          <details id="android-help" hidden>
+            <summary>Установка на Android</summary>
+            <ol>
+              <li>Откройте скачанный Relay.apk. Телефон спросит, можно ли ставить программы из браузера: разрешите это один раз.</li>
+              <li>Если появится предупреждение Play Защиты, выберите «Всё равно установить». Relay нет в Google Play, поэтому Google его не знает.</li>
+              <li>Relay уже есть на компьютере? На телефоне нажмите «У меня уже есть Relay», а на компьютере откройте «Параметры», «Устройства».</li>
+              <li>Новую версию ставьте поверх старой: переписка останется.</li>
+            </ol>
+          </details>
         </section>
       </div>
 
@@ -67,7 +87,7 @@
         <dl>
           <div><dt>Соединение</dt><dd>P2P — напрямую, если сеть позволяет</dd></div>
           <div><dt>Переписка</dt><dd>Личные сообщения шифруются при передаче</dd></div>
-          <div><dt>История</dt><dd>Хранится на вашем компьютере</dd></div>
+          <div><dt>История</dt><dd>Хранится на ваших устройствах</dd></div>
         </dl>
         <details>
           <summary>Если не получается позвонить</summary>
